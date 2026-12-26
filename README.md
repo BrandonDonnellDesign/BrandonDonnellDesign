@@ -11,11 +11,13 @@ I build practical software projects that solve real-world problems, with a focus
 
 ## Selected projects
 
-- [Tally Relay](https://github.com/BrandonDonnellDesign/kick-youtube-relay) — streaming relay and channel-management project.
-- [Family Command Center](https://github.com/BrandonDonnellDesign/family-command-center) — family dashboard and service integrations.
 - [PECS](https://github.com/BrandonDonnellDesign/PECS) — picture-based communication board project.
-- [AMAT-TOOLS](https://github.com/BrandonDonnellDesign/AMAT-TOOLS) — warehouse and operations utilities.
 - [TimeNova](https://github.com/BrandonDonnellDesign/TimeNova) — timesheet export and checking tools.
+- [NutritionTracker](https://github.com/BrandonDonnellDesign/NutritionTracker) — nutrition tracking application.
+- [Storage Location Label Maker](https://github.com/BrandonDonnellDesign/storage-location-label-maker) — printable warehouse location labels with Code 128 barcodes.
+- [Glucose Monitor](https://github.com/BrandonDonnellDesign/Glucose-Monitor) — live glucose dashboard interface.
+- [Clipline](https://github.com/BrandonDonnellDesign/clipline) — stream clip and timestamp utility.
+- [Multi-Stream](https://github.com/BrandonDonnellDesign/multi-stream) — multi-platform stream viewing workspace.
 - [QuestWright](https://github.com/BrandonDonnellDesign/QuestWright) — quest and content authoring utility.
 
 ## Approach
